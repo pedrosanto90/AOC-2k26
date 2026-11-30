@@ -2,12 +2,14 @@ package main
 
 import (
 	"fmt"
+	"os"
 	"strings"
 )
 
 func main() {
 	height := 13
 	drawTree(height)
+	day := cmdLineArgs()
 
 	fmt.Println("#########################")
 	fmt.Println("#                       #")
@@ -16,6 +18,18 @@ func main() {
 	fmt.Println("#########################")
 
 	fmt.Println("\n\nAuthor: Pedro Santo @ 2026")
+
+	if len(day) > 1 {
+		switch day {
+		case "day1":
+			// these should call day1 function
+			fmt.Println(day)
+		default:
+			fmt.Println("Invalid Day")
+		}
+	} else {
+		return
+	}
 }
 
 func drawTree(height int) {
@@ -29,5 +43,13 @@ func drawTree(height int) {
 
 	for i := 0; i < 3; i++ {
 		fmt.Println(strings.Repeat(" ", height-2) + "###")
+	}
+}
+
+func cmdLineArgs() string {
+	if len(os.Args) < 2 {
+		return ""
+	} else {
+		return os.Args[1]
 	}
 }
