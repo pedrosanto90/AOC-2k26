@@ -15,4 +15,4 @@ go run . day1
 ### Available days
 - None
 
-Author: Pedro Santo
+***Author**: Pedro Santo*
