@@ -13,6 +13,6 @@ go run . day1
 ```
 
 ### Available days
-- None
+- day1
 
 ***Author**: Pedro Santo*
