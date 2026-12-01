@@ -1,6 +1,7 @@
 package main
 
 import (
+	"aoc/2k26/day1"
 	"fmt"
 	"os"
 	"strings"
@@ -24,6 +25,7 @@ func main() {
 		case "day1":
 			// these should call day1 function
 			fmt.Println(day)
+			day1.Run()
 		default:
 			fmt.Println("Invalid Day")
 		}
