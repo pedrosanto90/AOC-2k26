@@ -14,5 +14,6 @@ go run . day1
 
 ### Available days
 - day1
+- day2
 
 ***Author**: Pedro Santo*

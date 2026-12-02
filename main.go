@@ -1,10 +1,12 @@
 package main
 
 import (
-	"aoc/2k26/day1"
 	"fmt"
 	"os"
 	"strings"
+
+	"aoc/2k26/day1"
+	"aoc/2k26/day2"
 )
 
 func main() {
@@ -24,8 +26,9 @@ func main() {
 		switch day {
 		case "day1":
 			// these should call day1 function
-			fmt.Println(day)
 			day1.Run()
+		case "day2":
+			day2.Run()
 		default:
 			fmt.Println("Invalid Day")
 		}
