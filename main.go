@@ -9,6 +9,7 @@ import (
 	"aoc/2k26/day2"
 	"aoc/2k26/day3"
 	"aoc/2k26/day4"
+	"aoc/2k26/day5"
 )
 
 func main() {
@@ -35,6 +36,8 @@ func main() {
 			day3.Run()
 		case "day4":
 			day4.Run()
+		case "day5":
+			day5.Run()
 		default:
 			fmt.Println("Invalid Day")
 		}
